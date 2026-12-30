@@ -93,7 +93,7 @@ class TunnelVpnService : VpnService() {
             TunnelState.setStatus(status, "الاتصال بـ ${config.serverHost}:${config.serverPort} (${config.mode.displayName})")
             updateNotification("جارٍ الاتصال...", "${config.mode.displayName} • ${config.serverHost}")
 
-            val disconnectSignal = java.util.concurrent.CompletableDeferred<String>()
+            val disconnectSignal = kotlinx.coroutines.CompletableDeferred<String>()
             try {
                 if (config.mode == TunnelMode.SOCKS5_PROXY) {
                     val bridge = Socks5Bridge(config, ::protect)
