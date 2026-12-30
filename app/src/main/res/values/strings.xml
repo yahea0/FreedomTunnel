@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreedomTunnel</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="tab_logs">السجل</string>
+    <string name="btn_connect">اتصال</string>
+    <string name="btn_disconnect">إيقاف</string>
+    <string name="btn_connecting">جارٍ الاتصال...</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="status_connecting">جارٍ إنشاء النفق...</string>
+    <string name="status_connected">متصل بنجاح</string>
+    <string name="status_reconnecting">إعادة الاتصال...</string>
+    <string name="notif_channel_name">حالة اتصال FreedomTunnel</string>
+    <string name="notif_channel_desc">إشعار دائم لعرض حالة النفق وسرعة النقل</string>
+</resources>
